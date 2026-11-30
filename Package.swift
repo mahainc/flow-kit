@@ -11,8 +11,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "FlowKit",
-      url: "https://github.com/mahainc/flow-kit/releases/download/1.2.67-27.2-ffi/FlowKit.xcframework.zip",
-      checksum: "0b178788b208e77064a30e51633a7ed76a2867f7aae180e96ceeb2058387be40"
+      url: "https://github.com/mahainc/flow-kit/releases/download/1.2.68-27.2-ffi/FlowKit.xcframework.zip",
+      checksum: "06343df13a9008f60bfcbe5971665b508c55dc0ce7202819bea9a4c9e878326c"
     ),
     .target(
       name: "asyncify_wasmFFI",

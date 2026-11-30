@@ -353,6 +353,11 @@ uint64_t uniffi_asyncify_wasm_fn_method_asyncifywasm_reset_downloads(void*_Nonnu
 void uniffi_asyncify_wasm_fn_method_asyncifywasm_sse_frame(void*_Nonnull ptr, RustBuffer url, RustBuffer data, RustCallStatus *_Nonnull out_status
 );
 #endif
+#ifndef UNIFFI_FFIDEF_UNIFFI_ASYNCIFY_WASM_FN_METHOD_ASYNCIFYWASM_SSE_FRAME_KEYED
+#define UNIFFI_FFIDEF_UNIFFI_ASYNCIFY_WASM_FN_METHOD_ASYNCIFYWASM_SSE_FRAME_KEYED
+void uniffi_asyncify_wasm_fn_method_asyncifywasm_sse_frame_keyed(void*_Nonnull ptr, RustBuffer key, RustBuffer url, RustBuffer data, RustCallStatus *_Nonnull out_status
+);
+#endif
 #ifndef UNIFFI_FFIDEF_UNIFFI_ASYNCIFY_WASM_FN_METHOD_ASYNCIFYWASM_START
 #define UNIFFI_FFIDEF_UNIFFI_ASYNCIFY_WASM_FN_METHOD_ASYNCIFYWASM_START
 uint64_t uniffi_asyncify_wasm_fn_method_asyncifywasm_start(void*_Nonnull ptr, RustBuffer path, RustBuffer opts
@@ -724,6 +729,12 @@ uint16_t uniffi_asyncify_wasm_checksum_method_asyncifywasm_reset_downloads(void
 #ifndef UNIFFI_FFIDEF_UNIFFI_ASYNCIFY_WASM_CHECKSUM_METHOD_ASYNCIFYWASM_SSE_FRAME
 #define UNIFFI_FFIDEF_UNIFFI_ASYNCIFY_WASM_CHECKSUM_METHOD_ASYNCIFYWASM_SSE_FRAME
 uint16_t uniffi_asyncify_wasm_checksum_method_asyncifywasm_sse_frame(void
+    
+);
+#endif
+#ifndef UNIFFI_FFIDEF_UNIFFI_ASYNCIFY_WASM_CHECKSUM_METHOD_ASYNCIFYWASM_SSE_FRAME_KEYED
+#define UNIFFI_FFIDEF_UNIFFI_ASYNCIFY_WASM_CHECKSUM_METHOD_ASYNCIFYWASM_SSE_FRAME_KEYED
+uint16_t uniffi_asyncify_wasm_checksum_method_asyncifywasm_sse_frame_keyed(void
     
 );
 #endif
